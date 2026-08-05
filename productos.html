@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de miel, velas y creaciones en resina de Miel, Luz y Color.">
+    <title>Productos | Miel, Luz y Color</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" aria-label="Miel, Luz y Color - Inicio">
+                <img src="img/logo-transparente.png" alt="Logo de Miel, Luz y Color">
+            </a>
+
+            <button class="boton-menu" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html?categoria=miel">Miel</a></li>
+                <li><a href="productos.html?categoria=velas">Velas</a></li>
+                <li><a href="productos.html?categoria=resina">Resina</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+
+            <a href="carrito.html" class="carrito">
+                <span aria-hidden="true">🛍️</span>
+                <span>Carrito</span>
+                <span class="cantidad-carrito">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagina-catalogo">
+        <section class="cabecera-pagina">
+            <p>Nuestras creaciones</p>
+            <h1 id="titulo-catalogo">Todos los productos</h1>
+            <span>Explora productos artesanales creados para regalar, decorar y disfrutar.</span>
+        </section>
+
+        <section class="catalogo" aria-labelledby="titulo-catalogo">
+            <div class="filtros-catalogo" aria-label="Filtrar productos por categoría">
+                <button class="filtro activo" type="button" data-categoria="todos">Todos</button>
+                <button class="filtro" type="button" data-categoria="miel">Miel</button>
+                <button class="filtro" type="button" data-categoria="velas">Velas</button>
+                <button class="filtro" type="button" data-categoria="resina">Resina</button>
+            </div>
+
+            <div class="grid-catalogo">
+                <article class="coleccion-previa" data-producto-categoria="miel">
+                    <div class="imagen-coleccion miel">
+                        <img src="img/icono-miel.png" alt="Colección de miel">
+                    </div>
+                    <div class="contenido-coleccion">
+                        <span>Miel</span>
+                        <h2>Dulzura natural</h2>
+                        <p>Aquí aparecerán nuestras presentaciones de miel disponibles.</p>
+                        <a href="index.html#contacto">Consultar disponibilidad</a>
+                    </div>
+                </article>
+
+                <article class="coleccion-previa" data-producto-categoria="velas">
+                    <div class="imagen-coleccion velas">
+                        <img src="img/icono-vela.png" alt="Colección de velas">
+                    </div>
+                    <div class="contenido-coleccion">
+                        <span>Velas</span>
+                        <h2>Luz para tus espacios</h2>
+                        <p>Aquí mostraremos aromas, tamaños y diseños de nuestras velas.</p>
+                        <a href="index.html#contacto">Consultar disponibilidad</a>
+                    </div>
+                </article>
+
+                <article class="coleccion-previa" data-producto-categoria="resina">
+                    <div class="imagen-coleccion resina">
+                        <img src="img/icono-resina.png" alt="Colección de resina">
+                    </div>
+                    <div class="contenido-coleccion">
+                        <span>Resina</span>
+                        <h2>Piezas llenas de color</h2>
+                        <p>Aquí encontrarás bisutería y objetos únicos elaborados en resina.</p>
+                        <a href="index.html#contacto">Consultar disponibilidad</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="aviso-catalogo">
+                <img src="img/abeja-chapi.png" alt="Abejita de Miel, Luz y Color">
+                <div>
+                    <h2>El catálogo está listo para crecer</h2>
+                    <p>En el siguiente paso agregaremos aquí las fotografías, precios y descripciones reales.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenido-footer">
+            <div class="marca-footer">
+                <a href="index.html"><img src="img/logo-transparente.png" alt="Miel, Luz y Color"></a>
+                <p>Detalles artesanales creados para iluminar momentos especiales.</p>
+            </div>
+            <div class="enlaces-footer">
+                <h3>Explora</h3>
+                <a href="index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="index.html#conocenos">Conócenos</a>
+                <a href="index.html#contacto">Contacto</a>
+            </div>
+            <div class="contacto-footer">
+                <h3>Encuéntranos</h3>
+                <a href="https://wa.me/573146799603" target="_blank" rel="noopener noreferrer">WhatsApp: 314 679 9603</a>
+                <a href="https://www.instagram.com/mielluzycolor/" target="_blank" rel="noopener noreferrer">Instagram: @mielluzycolor</a>
+            </div>
+        </div>
+        <div class="final-footer">
+            <p>© <span id="anio-actual">2026</span> Miel, Luz y Color. Hecho con cariño.</p>
+            <a href="#">Volver arriba ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/productos.js"></script>
+</body>
+</html>

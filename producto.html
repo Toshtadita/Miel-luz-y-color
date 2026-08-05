@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalle de producto de Miel, Luz y Color.">
+    <title>Detalle de producto | Miel, Luz y Color</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" aria-label="Miel, Luz y Color - Inicio">
+                <img src="img/logo-transparente.png" alt="Logo de Miel, Luz y Color">
+            </a>
+            <button class="boton-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html?categoria=miel">Miel</a></li>
+                <li><a href="productos.html?categoria=velas">Velas</a></li>
+                <li><a href="productos.html?categoria=resina">Resina</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+            <a href="carrito.html" class="carrito">
+                <span aria-hidden="true">🛍️</span><span>Carrito</span><span class="cantidad-carrito">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagina-detalle">
+        <a class="volver-catalogo" href="productos.html">← Volver al catálogo</a>
+
+        <section class="detalle-vacio">
+            <div class="marco-producto">
+                <img src="img/icono-miel.png" alt="Espacio para la fotografía del producto">
+            </div>
+            <div class="informacion-producto">
+                <p class="etiqueta-seccion">Próximamente</p>
+                <h1>Detalle del producto</h1>
+                <p>
+                    Esta página está preparada para mostrar fotografías, descripción,
+                    precio, presentación y disponibilidad de cada producto.
+                </p>
+                <div class="precio-pendiente">Precio por agregar</div>
+                <button type="button" disabled>Agregar al carrito</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina pie-pagina-compacto">
+        <div class="final-footer">
+            <p>© <span id="anio-actual">2026</span> Miel, Luz y Color. Hecho con cariño.</p>
+            <a href="index.html#contacto">Contáctanos</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

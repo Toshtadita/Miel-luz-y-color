@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Carrito de compras de Miel, Luz y Color.">
+    <title>Carrito | Miel, Luz y Color</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" aria-label="Miel, Luz y Color - Inicio">
+                <img src="img/logo-transparente.png" alt="Logo de Miel, Luz y Color">
+            </a>
+            <button class="boton-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html?categoria=miel">Miel</a></li>
+                <li><a href="productos.html?categoria=velas">Velas</a></li>
+                <li><a href="productos.html?categoria=resina">Resina</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+            <a href="carrito.html" class="carrito carrito-actual" aria-current="page">
+                <span aria-hidden="true">🛍️</span><span>Carrito</span><span class="cantidad-carrito">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagina-carrito">
+        <section class="cabecera-pagina cabecera-carrito">
+            <p>Tu selección</p>
+            <h1>Carrito de compras</h1>
+            <span>Revisa aquí los productos antes de enviar tu pedido por WhatsApp.</span>
+        </section>
+
+        <section class="carrito-vacio">
+            <div class="bolsa-vacia" aria-hidden="true">🛍️</div>
+            <h2>Tu carrito está vacío</h2>
+            <p>Cuando agreguemos los primeros productos, podrás seleccionarlos y ver el total aquí.</p>
+            <a href="productos.html">Explorar el catálogo</a>
+        </section>
+    </main>
+
+    <footer class="pie-pagina pie-pagina-compacto">
+        <div class="final-footer">
+            <p>© <span id="anio-actual">2026</span> Miel, Luz y Color. Hecho con cariño.</p>
+            <a href="index.html#contacto">¿Necesitas ayuda?</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>
