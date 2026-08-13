@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Catálogo de miel, velas y creaciones en resina de Miel, Luz y Color.">
+    <meta name="description" content="Catálogo de miel, velas y cerámicas, creaciones en resina y huevos de gallina y codorniz de Miel, Luz y Color.">
     <title>Productos | Miel, Luz y Color</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -21,8 +21,9 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="productos.html?categoria=miel">Miel</a></li>
-                <li><a href="productos.html?categoria=velas">Velas</a></li>
+                <li><a href="productos.html?categoria=velas">Velas y cerámicas</a></li>
                 <li><a href="productos.html?categoria=resina">Resina</a></li>
+                <li><a href="productos.html?categoria=huevos">Huevos</a></li>
                 <li><a href="index.html#contacto">Contacto</a></li>
             </ul>
 
@@ -45,8 +46,9 @@
             <div class="filtros-catalogo" aria-label="Filtrar productos por categoría">
                 <button class="filtro activo" type="button" data-categoria="todos">Todos</button>
                 <button class="filtro" type="button" data-categoria="miel">Miel</button>
-                <button class="filtro" type="button" data-categoria="velas">Velas</button>
+                <button class="filtro" type="button" data-categoria="velas">Velas y cerámicas</button>
                 <button class="filtro" type="button" data-categoria="resina">Resina</button>
+                <button class="filtro" type="button" data-categoria="huevos">Huevos</button>
             </div>
 
             <div class="grid-catalogo">
@@ -64,12 +66,12 @@
 
                 <article class="coleccion-previa" data-producto-categoria="velas">
                     <div class="imagen-coleccion velas">
-                        <img src="img/icono-vela.png" alt="Colección de velas">
+                        <img src="img/icono-vela.png" alt="Colección de velas y cerámicas">
                     </div>
                     <div class="contenido-coleccion">
-                        <span>Velas</span>
-                        <h2>Luz para tus espacios</h2>
-                        <p>Aquí mostraremos aromas, tamaños y diseños de nuestras velas.</p>
+                        <span>Velas y cerámicas</span>
+                        <h2>Luz y formas para tus espacios</h2>
+                        <p>Aquí mostraremos aromas, tamaños y diseños de nuestras velas y piezas de cerámica.</p>
                         <a href="index.html#contacto">Consultar disponibilidad</a>
                     </div>
                 </article>
@@ -82,6 +84,22 @@
                         <span>Resina</span>
                         <h2>Piezas llenas de color</h2>
                         <p>Aquí encontrarás bisutería y objetos únicos elaborados en resina.</p>
+                        <a href="index.html#contacto">Consultar disponibilidad</a>
+                    </div>
+                </article>
+
+                <article class="coleccion-previa" data-producto-categoria="huevos">
+                    <div class="imagen-coleccion huevos">
+                        <img src="img/icono-huevos.png" alt="Canasta con huevos de gallina y codorniz">
+                    </div>
+                    <div class="contenido-coleccion">
+                        <span>Huevos</span>
+                        <h2>Frescura para tu mesa</h2>
+                        <p>Encontrarás huevos de gallina y huevos de codorniz según disponibilidad.</p>
+                        <div class="tipos-huevos" aria-label="Tipos disponibles">
+                            <span>Gallina</span>
+                            <span>Codorniz</span>
+                        </div>
                         <a href="index.html#contacto">Consultar disponibilidad</a>
                     </div>
                 </article>

@@ -15,8 +15,9 @@ function mostrarCategoria(categoria) {
     const titulos = {
         todos: "Todos los productos",
         miel: "Productos de miel",
-        velas: "Velas artesanales",
-        resina: "Creaciones en resina"
+        velas: "Velas y cerámicas",
+        resina: "Creaciones en resina",
+        huevos: "Huevos de gallina y codorniz"
     };
 
     tituloCatalogo.textContent = titulos[categoria] || titulos.todos;
@@ -31,6 +32,6 @@ filtros.forEach(function (filtro) {
 });
 
 const categoriaInicial = new URLSearchParams(window.location.search).get("categoria");
-const categoriasPermitidas = ["miel", "velas", "resina"];
+const categoriasPermitidas = ["miel", "velas", "resina", "huevos"];
 
 mostrarCategoria(categoriasPermitidas.includes(categoriaInicial) ? categoriaInicial : "todos");

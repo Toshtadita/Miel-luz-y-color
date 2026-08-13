@@ -40,7 +40,7 @@ nav ul {
     left: 50%;
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: clamp(12px, 1.5vw, 26px);
     list-style: none;
     transform: translateX(-50%);
 }
@@ -50,7 +50,8 @@ nav ul li a {
     display: block;
     padding: 10px 2px;
     color: #573318;
-    font-size: 17px;
+    font-size: 16px;
+    white-space: nowrap;
     font-weight: bold;
     text-decoration: none;
     transition: color 0.3s ease;
@@ -353,7 +354,7 @@ nav ul li a:hover::after {
     width: min(1120px, 100%);
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 28px;
 }
 
@@ -391,6 +392,10 @@ nav ul li a:hover::after {
     background: #d88498;
 }
 
+.tarjeta-categoria:nth-child(4)::before {
+    background: #839a58;
+}
+
 .tarjeta-categoria:hover {
     box-shadow: 0 20px 42px rgba(87, 51, 24, 0.2);
     transform: translateY(-9px);
@@ -424,6 +429,10 @@ nav ul li a:hover::after {
 
 .tarjeta-categoria:nth-child(3) .icono-categoria {
     background: linear-gradient(145deg, #f4ced7, #d98398);
+}
+
+.tarjeta-categoria:nth-child(4) .icono-categoria {
+    background: linear-gradient(145deg, #e8efc9, #a9bd70);
 }
 
 .tarjeta-categoria h3 {
@@ -835,6 +844,163 @@ nav ul li a:hover::after {
 
 .contenido-teaser-apicultura > a:hover span {
     transform: translateX(6px);
+}
+
+/* ================= CONVENIO NATURA APIS ================= */
+.alianza-sanitaria {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(280px, 0.75fr) minmax(440px, 1.25fr);
+    align-items: center;
+    gap: clamp(45px, 7vw, 105px);
+    padding: 90px max(9%, 28px);
+    background:
+        radial-gradient(circle at 13% 48%, rgba(235, 177, 54, 0.2), transparent 27%),
+        linear-gradient(120deg, #fffaf0, #f8e8bd 58%, #efd18c);
+    border-top: 1px solid rgba(139, 79, 20, 0.15);
+    border-bottom: 1px solid rgba(139, 79, 20, 0.18);
+}
+
+.alianza-sanitaria::after {
+    content: "";
+    position: absolute;
+    right: -80px;
+    bottom: -115px;
+    width: 280px;
+    height: 315px;
+    opacity: 0.12;
+    background: #c88d25;
+    clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0 50%);
+}
+
+.logo-alianza {
+    position: relative;
+    z-index: 1;
+    width: min(365px, 100%);
+    margin: 0 auto;
+    padding: clamp(18px, 2.5vw, 30px) clamp(18px, 2.5vw, 30px) 20px;
+    border: 1px solid rgba(154, 96, 21, 0.22);
+    border-radius: 30px;
+    background: rgba(255, 253, 245, 0.94);
+    box-shadow:
+        0 22px 50px rgba(76, 42, 15, 0.14),
+        inset 0 0 0 6px rgba(234, 192, 103, 0.08);
+}
+
+.logo-alianza img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 17px;
+    mix-blend-mode: multiply;
+    filter: saturate(0.9) contrast(1.05);
+}
+
+.logo-alianza figcaption {
+    width: fit-content;
+    margin: 15px auto 0;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: #f7e9bd;
+    color: #754718;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.7px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.contenido-alianza {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
+
+.contenido-alianza h2 {
+    max-width: 650px;
+    margin-bottom: 20px;
+    color: #4a2914;
+    font-size: clamp(36px, 4.5vw, 58px);
+    line-height: 1.08;
+}
+
+.introduccion-alianza {
+    max-width: 700px;
+    color: #6e4a2e;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.credencial-alianza {
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    max-width: 690px;
+    margin: 28px 0 16px;
+    border: 1px solid rgba(146, 88, 22, 0.18);
+    border-radius: 18px;
+    background: rgba(255, 253, 244, 0.9);
+    box-shadow: 0 14px 30px rgba(88, 49, 19, 0.1);
+}
+
+.dato-alianza {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 20px 23px;
+}
+
+.registro-alianza {
+    border-left: 1px solid rgba(146, 88, 22, 0.18);
+    background: rgba(236, 190, 87, 0.13);
+}
+
+.dato-alianza span {
+    color: #8b5e2f;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.dato-alianza strong {
+    color: #4d2b15;
+    font-size: clamp(19px, 2vw, 24px);
+}
+
+.alcance-registro {
+    max-width: 650px;
+    color: #86684c;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.aviso-convenio-miel {
+    margin-top: 24px;
+    padding: 20px 22px;
+    border-left: 5px solid #d59b2e;
+    border-radius: 0 16px 16px 0;
+    background: #fff2cc;
+    box-shadow: 0 10px 22px rgba(78, 43, 15, 0.08);
+}
+
+.aviso-convenio-miel strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #573318;
+    font-size: 19px;
+}
+
+.aviso-convenio-miel p {
+    margin-bottom: 9px;
+    color: #765039;
+    line-height: 1.6;
+}
+
+.aviso-convenio-miel a {
+    color: #9b5b16;
+    font-weight: bold;
 }
 
 .pagina-origen {
@@ -1277,7 +1443,7 @@ nav ul li a:hover::after {
     width: min(1150px, 100%);
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 28px;
 }
 
@@ -1310,6 +1476,10 @@ nav ul li a:hover::after {
     background: linear-gradient(145deg, #f8dfe4, #db8da0);
 }
 
+.imagen-coleccion.huevos {
+    background: linear-gradient(145deg, #edf1d3, #aebc73);
+}
+
 .imagen-coleccion img {
     width: 190px;
     height: 190px;
@@ -1320,6 +1490,23 @@ nav ul li a:hover::after {
 
 .coleccion-previa:hover .imagen-coleccion img {
     transform: scale(1.06) rotate(-2deg);
+}
+
+.tipos-huevos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 3px 0 18px;
+}
+
+.tipos-huevos span {
+    padding: 6px 11px;
+    border: 1px solid rgba(102, 116, 56, 0.3);
+    border-radius: 999px;
+    color: #596333;
+    font-size: 13px;
+    font-weight: bold;
+    background: #f1f3dc;
 }
 
 .contenido-coleccion {
@@ -1504,6 +1691,31 @@ nav ul li a:hover::after {
     padding-top: 20px;
 }
 
+@media (max-width: 1180px) {
+    .contenedor-categorias {
+        max-width: 820px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1050px) {
+    nav {
+        padding: 10px 24px;
+    }
+
+    nav img {
+        width: 112px;
+    }
+
+    nav ul {
+        gap: 11px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+}
+
 /* ================= CELULARES ================= */
 @media (max-width: 768px) {
     nav {
@@ -1565,6 +1777,38 @@ nav ul li a:hover::after {
 
     .contenido-inicio h1 {
         font-size: 37px;
+    }
+
+    .alianza-sanitaria {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 65px 24px;
+        text-align: center;
+    }
+
+    .logo-alianza {
+        width: min(310px, 100%);
+        transform: none;
+    }
+
+    .contenido-alianza {
+        margin: 0 auto;
+    }
+
+    .credencial-alianza {
+        grid-template-columns: 1fr;
+        margin-right: auto;
+        margin-left: auto;
+        text-align: left;
+    }
+
+    .registro-alianza {
+        border-top: 1px solid rgba(146, 88, 22, 0.18);
+        border-left: 0;
+    }
+
+    .alcance-registro {
+        margin: 0 auto;
     }
 
     .descripcion {
