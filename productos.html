@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Catálogo de miel, velas y cerámicas, creaciones en resina y huevos de gallina y codorniz de Miel, Luz y Color.">
+    <meta name="description" content="Catálogo de productos de la colmena, velas y cerámicas, creaciones en resina y huevos de Miel, Luz y Color.">
     <title>Productos | Miel, Luz y Color</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,7 +20,7 @@
 
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="productos.html?categoria=miel">Miel</a></li>
+                <li><a href="productos.html?categoria=miel">Colmena</a></li>
                 <li><a href="productos.html?categoria=velas">Velas y cerámicas</a></li>
                 <li><a href="productos.html?categoria=resina">Resina</a></li>
                 <li><a href="productos.html?categoria=huevos">Huevos</a></li>
@@ -45,22 +45,64 @@
         <section class="catalogo" aria-labelledby="titulo-catalogo">
             <div class="filtros-catalogo" aria-label="Filtrar productos por categoría">
                 <button class="filtro activo" type="button" data-categoria="todos">Todos</button>
-                <button class="filtro" type="button" data-categoria="miel">Miel</button>
+                <button class="filtro" type="button" data-categoria="miel">Colmena</button>
                 <button class="filtro" type="button" data-categoria="velas">Velas y cerámicas</button>
                 <button class="filtro" type="button" data-categoria="resina">Resina</button>
                 <button class="filtro" type="button" data-categoria="huevos">Huevos</button>
             </div>
 
             <div class="grid-catalogo">
-                <article class="coleccion-previa" data-producto-categoria="miel">
-                    <div class="imagen-coleccion miel">
-                        <img src="img/icono-miel.png" alt="Colección de miel">
+                <article class="coleccion-previa tarjeta-producto-real" data-producto-categoria="miel">
+                    <div class="imagen-coleccion imagen-producto-real">
+                        <span class="estado-producto">Disponible</span>
+                        <img src="img/productos/miel-natural-1000g.png" alt="Tres botellas de miel de abejas 100% natural de Miel, Luz y Color" loading="lazy">
                     </div>
                     <div class="contenido-coleccion">
-                        <span>Miel</span>
-                        <h2>Dulzura natural</h2>
-                        <p>Aquí aparecerán nuestras presentaciones de miel disponibles.</p>
-                        <a href="index.html#contacto">Consultar disponibilidad</a>
+                        <span>Productos de la colmena</span>
+                        <h2>Miel de abejas 100% natural</h2>
+                        <div class="presentacion-producto">Contenido neto: 1000 g</div>
+                        <p>Miel natural en presentación familiar de un kilogramo.</p>
+                        <strong class="precio-producto">$38.000 <small>COP</small></strong>
+                        <div class="acciones-producto">
+                            <a href="producto.html?id=miel-natural-1000g">Ver detalles</a>
+                            <button
+                                type="button"
+                                data-agregar-producto
+                                data-id="miel-natural-1000g"
+                                data-nombre="Miel de abejas 100% natural"
+                                data-presentacion="1000 g"
+                                data-precio="38000"
+                                data-imagen="img/productos/miel-natural-1000g.png"
+                            >Agregar</button>
+                        </div>
+                        <div class="mensaje-agregado" aria-live="polite"></div>
+                    </div>
+                </article>
+
+                <article class="coleccion-previa tarjeta-producto-real" data-producto-categoria="miel">
+                    <div class="imagen-coleccion imagen-producto-real">
+                        <span class="estado-producto">Disponible</span>
+                        <img src="img/productos/miel-natural-500g.png" alt="Botellas de miel de abejas 100% natural de 500 gramos" loading="lazy">
+                    </div>
+                    <div class="contenido-coleccion">
+                        <span>Productos de la colmena</span>
+                        <h2>Miel de abejas 100% natural</h2>
+                        <div class="presentacion-producto">Contenido neto: 500 g</div>
+                        <p>Una presentación práctica de miel natural para disfrutar todos los días.</p>
+                        <strong class="precio-producto">$20.000 <small>COP</small></strong>
+                        <div class="acciones-producto">
+                            <a href="producto.html?id=miel-natural-500g">Ver detalles</a>
+                            <button
+                                type="button"
+                                data-agregar-producto
+                                data-id="miel-natural-500g"
+                                data-nombre="Miel de abejas 100% natural"
+                                data-presentacion="500 g"
+                                data-precio="20000"
+                                data-imagen="img/productos/miel-natural-500g.png"
+                            >Agregar</button>
+                        </div>
+                        <div class="mensaje-agregado" aria-live="polite"></div>
                     </div>
                 </article>
 
@@ -108,8 +150,8 @@
             <div class="aviso-catalogo">
                 <img src="img/abeja-chapi.png" alt="Abejita de Miel, Luz y Color">
                 <div>
-                    <h2>El catálogo está listo para crecer</h2>
-                    <p>En el siguiente paso agregaremos aquí las fotografías, precios y descripciones reales.</p>
+                    <h2>Nuestro catálogo comienza a tomar forma</h2>
+                    <p>Ya puedes encontrar nuestras presentaciones de miel de 500 g y 1000 g. Aquí iremos sumando polen, propóleo, cera y nuevos productos.</p>
                 </div>
             </div>
         </section>

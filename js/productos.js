@@ -14,7 +14,7 @@ function mostrarCategoria(categoria) {
 
     const titulos = {
         todos: "Todos los productos",
-        miel: "Productos de miel",
+        miel: "Productos de la colmena",
         velas: "Velas y cerámicas",
         resina: "Creaciones en resina",
         huevos: "Huevos de gallina y codorniz"

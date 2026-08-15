@@ -124,3 +124,98 @@ const anioActual = document.querySelector("#anio-actual");
 if (anioActual) {
     anioActual.textContent = new Date().getFullYear();
 }
+
+/* ================= CARRITO LOCAL ================= */
+const CLAVE_CARRITO = "miel-luz-color-carrito";
+const PRECIOS_VIGENTES = {
+    "miel-natural-1000g": 38000,
+    "miel-natural-500g": 20000
+};
+
+function obtenerCarrito() {
+    try {
+        const carrito = JSON.parse(localStorage.getItem(CLAVE_CARRITO)) || [];
+
+        return carrito.map(function (producto) {
+            if (PRECIOS_VIGENTES[producto.id]) {
+                producto.precio = PRECIOS_VIGENTES[producto.id];
+            }
+
+            return producto;
+        });
+    } catch (error) {
+        return [];
+    }
+}
+
+function guardarCarrito(carrito) {
+    localStorage.setItem(CLAVE_CARRITO, JSON.stringify(carrito));
+    actualizarContadorCarrito();
+}
+
+function actualizarContadorCarrito() {
+    const cantidad = obtenerCarrito().reduce(function (total, producto) {
+        return total + producto.cantidad;
+    }, 0);
+
+    document.querySelectorAll(".cantidad-carrito").forEach(function (contador) {
+        contador.textContent = cantidad;
+    });
+}
+
+function agregarProducto(boton) {
+    const carrito = obtenerCarrito();
+    const id = boton.dataset.id;
+    const productoExistente = carrito.find(function (producto) {
+        return producto.id === id;
+    });
+
+    if (productoExistente) {
+        productoExistente.cantidad += 1;
+    } else {
+        carrito.push({
+            id: id,
+            nombre: boton.dataset.nombre,
+            presentacion: boton.dataset.presentacion,
+            precio: Number(boton.dataset.precio),
+            imagen: boton.dataset.imagen,
+            cantidad: 1
+        });
+    }
+
+    guardarCarrito(carrito);
+
+    const contenedor = boton.closest(".contenido-coleccion, .informacion-producto");
+    const mensaje = contenedor ? contenedor.querySelector(".mensaje-agregado") : null;
+    const textoOriginal = boton.textContent;
+
+    boton.textContent = "Agregado ✓";
+    boton.classList.add("producto-agregado");
+
+    if (mensaje) {
+        mensaje.textContent = "Producto agregado al carrito.";
+    }
+
+    window.setTimeout(function () {
+        boton.textContent = textoOriginal;
+        boton.classList.remove("producto-agregado");
+        if (mensaje) {
+            mensaje.textContent = "";
+        }
+    }, 1800);
+}
+
+document.addEventListener("click", function (evento) {
+    const boton = evento.target.closest("[data-agregar-producto]");
+
+    if (boton) {
+        agregarProducto(boton);
+    }
+});
+
+window.tiendaMiel = {
+    obtenerCarrito: obtenerCarrito,
+    guardarCarrito: guardarCarrito
+};
+
+actualizarContadorCarrito();

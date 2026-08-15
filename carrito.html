@@ -16,7 +16,7 @@
             <button class="boton-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="productos.html?categoria=miel">Miel</a></li>
+                <li><a href="productos.html?categoria=miel">Colmena</a></li>
                 <li><a href="productos.html?categoria=velas">Velas y cerámicas</a></li>
                 <li><a href="productos.html?categoria=resina">Resina</a></li>
                 <li><a href="productos.html?categoria=huevos">Huevos</a></li>
@@ -35,11 +35,24 @@
             <span>Revisa aquí los productos antes de enviar tu pedido por WhatsApp.</span>
         </section>
 
-        <section class="carrito-vacio">
+        <section class="carrito-vacio" id="carrito-vacio">
             <div class="bolsa-vacia" aria-hidden="true">🛍️</div>
             <h2>Tu carrito está vacío</h2>
-            <p>Cuando agreguemos los primeros productos, podrás seleccionarlos y ver el total aquí.</p>
+            <p>Agrega nuestra primera presentación de miel y podrás revisar aquí tu pedido.</p>
             <a href="productos.html">Explorar el catálogo</a>
+        </section>
+
+        <section class="carrito-con-productos" id="carrito-con-productos" hidden>
+            <div class="lista-carrito" id="lista-carrito"></div>
+            <aside class="resumen-carrito">
+                <p>Resumen del pedido</p>
+                <div>
+                    <span>Total</span>
+                    <strong id="total-carrito">$0 COP</strong>
+                </div>
+                <a id="finalizar-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Enviar pedido por WhatsApp</a>
+                <button id="vaciar-carrito" type="button">Vaciar carrito</button>
+            </aside>
         </section>
     </main>
 
