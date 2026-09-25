@@ -1494,6 +1494,22 @@ nav ul li a:hover::after {
     filter: none;
 }
 
+.tarjeta-producto-vela .imagen-producto-real {
+    aspect-ratio: 4 / 5;
+    height: auto;
+    padding: 8px;
+    background: linear-gradient(145deg, #fff7e8, #f6dfb9);
+}
+
+.tarjeta-producto-vela .imagen-producto-real img {
+    object-fit: contain;
+    border-radius: 16px;
+}
+
+.tarjeta-producto-vela .contenido-coleccion > p {
+    min-height: 48px;
+}
+
 .tarjeta-producto-real:hover .imagen-producto-real img {
     transform: scale(1.035);
 }
@@ -1726,6 +1742,20 @@ nav ul li a:hover::after {
     min-height: 480px;
     object-fit: cover;
     filter: none;
+}
+
+.foto-producto-detalle.producto-vertical {
+    padding: 18px;
+    background: linear-gradient(145deg, #fff8e9, #f1d8aa);
+}
+
+.marco-producto.foto-producto-detalle.producto-vertical img {
+    width: 100%;
+    height: auto;
+    max-height: 700px;
+    min-height: 0;
+    object-fit: contain;
+    border-radius: 22px;
 }
 
 .informacion-producto h1 {

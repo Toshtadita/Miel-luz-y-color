@@ -129,7 +129,19 @@ if (anioActual) {
 const CLAVE_CARRITO = "miel-luz-color-carrito";
 const PRECIOS_VIGENTES = {
     "miel-natural-1000g": 38000,
-    "miel-natural-500g": 20000
+    "miel-natural-500g": 20000,
+    "vela-girasol": 20000,
+    "vela-margarita": 13000,
+    "vela-suculentas": 25000,
+    "cofre-con-vela": 20000,
+    "vela-tres-peonias": 25000,
+    "florero-artesanal": 15000,
+    "vela-huellita": 25000,
+    "vela-rosa-en-vaso": 16000,
+    "vela-rosa-con-base": 8000,
+    "vela-peonia-en-cofre": 15000,
+    "combo-florero-rosa-base": 30000,
+    "vela-alas-angel-en-cofre": 20000
 };
 
 function obtenerCarrito() {
@@ -177,6 +189,7 @@ function agregarProducto(boton) {
             id: id,
             nombre: boton.dataset.nombre,
             presentacion: boton.dataset.presentacion,
+            categoria: boton.dataset.categoria || "Productos de la colmena",
             precio: Number(boton.dataset.precio),
             imagen: boton.dataset.imagen,
             cantidad: 1

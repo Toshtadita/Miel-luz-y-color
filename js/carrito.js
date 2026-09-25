@@ -46,7 +46,7 @@ function renderizarCarrito() {
             <article class="item-carrito">
                 <img src="${producto.imagen}" alt="${producto.nombre}">
                 <div class="datos-item-carrito">
-                    <span>Productos de la colmena</span>
+                    <span>${producto.categoria || "Productos de la colmena"}</span>
                     <h2>${producto.nombre}</h2>
                     <p>${producto.presentacion}</p>
                     <strong>${formatearPrecio(producto.precio)}</strong>
