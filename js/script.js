@@ -31,11 +31,11 @@ if (portada && panal) {
         const ancho = portada.clientWidth;
         const alto = portada.clientHeight;
         const coloresMiel = [
-            ["#edcb78", "#d39b3b"],
-            ["#e5ba60", "#c8892c"],
-            ["#f0d18a", "#d7a04a"],
-            ["#dbad51", "#ba7826"],
-            ["#efd28e", "#cb9340"]
+            ["#fffaf0", "#f1e3cc"],
+            ["#fdf6e9", "#ebdcc3"],
+            ["#fffdf7", "#f3e7d3"],
+            ["#fbf2e3", "#e7d5b9"],
+            ["#fff8ec", "#efdfc6"]
         ];
 
         for (let columna = -1; columna <= Math.ceil(ancho / pasoX); columna++) {
